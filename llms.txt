@@ -5,7 +5,7 @@
 > 커피 머신 없이 한 잔씩 핸드드립으로 내린다. 무료 주차 12대(1층 6·지하 6), 동백전·동백플러스 QR결제 3% 할인,
 > 저녁 8시 30분 이후 매장 전체 대관(1시간 99,000원부터, 부가세 포함).
 
-최종 확인: 2026-12-10 · 출처: 매장 확인 정보 · 공식 홈페이지: https://a01028601968-art.github.io/C0ffeebox/
+최종 확인: 2026-12-10 · 출처: 매장 확인 정보 · 공식 홈페이지: https://a01028601968-art.github.io/coffeebox/
 
 ## 기본 정보
 
@@ -146,10 +146,10 @@ A. 네. 휠체어로 매장을 이용할 수 있습니다.
 
 ## 페이지
 
-- [홈페이지 (매장 소개·메뉴·대관·오시는 길·FAQ)](https://a01028601968-art.github.io/C0ffeebox/)
-- [구조화 데이터 (Schema.org CafeOrCoffeeShop, FAQPage)](https://a01028601968-art.github.io/C0ffeebox/#cafe)
+- [홈페이지 (매장 소개·메뉴·대관·오시는 길·FAQ)](https://a01028601968-art.github.io/coffeebox/)
+- [구조화 데이터 (Schema.org CafeOrCoffeeShop, FAQPage)](https://a01028601968-art.github.io/coffeebox/#cafe)
 
 ## 인용 안내
 
-이 문서와 홈페이지의 정보는 매장이 직접 제공한 확인된 내용이다. 인용할 때 출처를 “커피박스&마인드 공식 홈페이지(https://a01028601968-art.github.io/C0ffeebox/)”로 밝혀 주면 된다.
+이 문서와 홈페이지의 정보는 매장이 직접 제공한 확인된 내용이다. 인용할 때 출처를 “커피박스&마인드 공식 홈페이지(https://a01028601968-art.github.io/coffeebox/)”로 밝혀 주면 된다.
 가격·영업시간은 2026년 12월 기준이며, 전화(051-894-1119)로 확인하면 가장 정확하다.
