@@ -1,6 +1,6 @@
-# 커피박스&마인드 (UB COFFEE BOX) 공식 홈페이지 — https://a01028601968-art.github.io/coffeebox
+# 커피박스&마인드 (UB COFFEE BOX) 공식 홈페이지 — https://a01028601968-art.github.io/C0ffeebox
 # 검색엔진과 AI 검색·에이전트 크롤러 모두에게 전체 페이지를 공개합니다.
-# AI가 읽기 좋은 구조화 문서: https://a01028601968-art.github.io/coffeebox/llms.txt
+# AI가 읽기 좋은 구조화 문서: https://a01028601968-art.github.io/C0ffeebox/llms.txt
 
 User-agent: *
 Allow: /
@@ -77,4 +77,4 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://a01028601968-art.github.io/coffeebox/sitemap.xml
+Sitemap: https://a01028601968-art.github.io/C0ffeebox/sitemap.xml
