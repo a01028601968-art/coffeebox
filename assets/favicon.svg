@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="커피박스 앤 마인드">
+  <rect width="64" height="64" rx="13" fill="#17110d"/>
+  <circle cx="32" cy="32" r="26.5" fill="none" stroke="#c8a86b" stroke-width="1.6" opacity=".65"/>
+  <path d="M19 21h26l-5.2 9.6H24.2z" fill="none" stroke="#f3e8d5" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M32 30.6v7.4" stroke="#f3e8d5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M26.6 38h10.8" stroke="#f3e8d5" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="32" cy="45.4" r="2.2" fill="#c8a86b"/>
+</svg>

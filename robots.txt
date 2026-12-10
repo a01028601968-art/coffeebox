@@ -1,0 +1,80 @@
+# 커피박스&마인드 (UB COFFEE BOX) 공식 홈페이지 — https://a01028601968-art.github.io/coffeebox
+# 검색엔진과 AI 검색·에이전트 크롤러 모두에게 전체 페이지를 공개합니다.
+# AI가 읽기 좋은 구조화 문서: https://a01028601968-art.github.io/coffeebox/llms.txt
+
+User-agent: *
+Allow: /
+
+# ── 일반 검색엔진 ──
+User-agent: Googlebot
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# ── AI 검색·에이전트 크롤러 (명시적 허용) ──
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://a01028601968-art.github.io/coffeebox/sitemap.xml
