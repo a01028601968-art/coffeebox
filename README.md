@@ -1,0 +1,137 @@
+# 커피박스 공식 홈페이지
+
+부산 동의대 앞 카페 **커피박스**(사업자등록 상호 커피박스&마인드 · 간판 영문명 UB COFFEE BOX) 의 1페이지 정적 홈페이지입니다.
+AI 검색(ChatGPT·Perplexity·Google AI 등)이 이 사이트를 읽고 가게를 정확히 소개할 수 있도록
+구조화 데이터와 `llms.txt`, AI 크롤러 허용 `robots.txt` 를 함께 넣었습니다.
+
+- 만든 날: 2026-12-10
+- 기준 정보: 2026년 12월 매장 확인 정보
+- 사진: `promo/assets/` 의 **실제 매장·메뉴 사진만** 사용 (AI 생성·타 매장 사진 없음)
+
+## 폴더 구조
+
+```
+promo/website/
+├── index.html          홈페이지 본문 (CSS·JS 포함, 외부 파일 의존 없음)
+├── robots.txt          검색엔진 + AI 크롤러 허용, sitemap 위치
+├── sitemap.xml         검색엔진 제출용
+├── llms.txt            AI가 읽는 요약 문서 (상호·주소·영업시간·메뉴·대관·FAQ·링크)
+├── assets/             웹용 사진 사본 + favicon.svg
+└── tools/
+    ├── build-assets.py 원본 사진 → 웹용 사본 만들기
+    ├── set-site-url.sh 배포 주소를 모든 파일에 채우기
+    ├── check.py        자체 점검(없는 파일·앵커·JSON-LD·금지 문구·태그)
+    └── preview.py      PC·모바일 스크린샷(작업 확인용)
+```
+
+## 1. 주소 채우기 (배포 직전 한 번)
+
+지금 파일에는 주소 자리에 `__SITE_URL__` 이 들어 있습니다. 배포할 주소가 정해지면:
+
+```bash
+bash promo/website/tools/set-site-url.sh https://<배포-주소>
+```
+
+`index.html`(canonical·OpenGraph·JSON-LD), `sitemap.xml`, `robots.txt`, `llms.txt` 가 한 번에 채워집니다.
+(스크립트는 백업 폴더를 알려 줍니다. 되돌릴 때 쓰세요.)
+
+## 2. 배포하기 (무료, 계정 하나로)
+
+### A. GitHub Pages — 주소 예: `https://<아이디>.github.io/coffeebox/`
+1. GitHub에서 새 저장소 `coffeebox` 를 **Public** 으로 만든다.
+2. 이 폴더의 파일을 그대로 올린다(index.html 이 최상위에 오게).
+3. Settings → Pages → Source `Deploy from a branch` → `main` / `/ (root)` → Save.
+4. 1~2분 뒤 주소가 열린다. 주소를 `set-site-url.sh` 로 먼저 채워 두면 canonical·sitemap 이 맞는다.
+
+### B. Netlify Drop — 주소 예: `https://coffeebox.netlify.app`
+1. https://app.netlify.com/drop 에 이 폴더를 통째로 끌어다 놓는다(로그인 필요, 무료).
+2. Site settings → Domain management 에서 주소를 확인하거나 원하는 이름으로 바꾼다.
+3. 폴더를 올리기 전에 `set-site-url.sh` 로 주소를 채운다.
+
+### C. 기존 웹호스팅(카페24·가비아 등)을 쓰는 경우
+FTP로 `promo/website/` 안의 내용을 `public_html/` 에 그대로 올리면 끝입니다.
+도메인이 이미 있다면 `https://<도메인>/` 로 `set-site-url.sh` 를 실행합니다.
+
+## 3. 배포 후 할 일 (AI가 찾아오게 하는 순서)
+
+1. **네이버 서치어드바이저**(searchadvisor.naver.com) → 사이트 등록 → `sitemap.xml` 제출
+2. **구글 서치 콘솔**(search.google.com/search-console) → URL 접두어 등록 → `sitemap.xml` 제출
+3. **빙 웹마스터 도구**(bing.com/webmasters) → 등록 (ChatGPT 검색이 Bing 계열 색인을 참고합니다)
+4. **네이버 플레이스**(스마트플레이스 → 기본정보 → 홈페이지)에 새 주소 입력 — 사장님 폰 앱에서 직접
+5. **구글 비즈니스 프로필**(business.google.com) → 웹사이트 주소 입력
+6. **카카오맵** 매장 정보 → 홈페이지 주소 입력
+7. 배포 1~2주 뒤, ChatGPT·Perplexity에 "동의대역 카페 추천"을 물어 노출되는지 확인
+
+`robots.txt` 는 GPTBot·OAI-SearchBot·ChatGPT-User·ClaudeBot·PerplexityBot·Google-Extended·Yeti 등
+AI·검색 크롤러를 모두 명시적으로 허용합니다. 사이트맵 주소는 `https://<주소>/sitemap.xml` 입니다.
+
+### 빙·챗GPT 쪽에 즉시 알리기 (IndexNow, 계정 불필요)
+
+저장소 최상위에 `559c57928413a64af5e817b5bfaa9aba.txt`(IndexNow 키)가 있습니다. 글을 고치고 배포할 때마다:
+
+```bash
+KEY=559c57928413a64af5e817b5bfaa9aba
+curl -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" \
+  -d "{\"host\":\"a01028601968-art.github.io\",\"key\":\"$KEY\",\"keyLocation\":\"https://a01028601968-art.github.io/coffeebox/$KEY.txt\",\"urlList\":[\"https://a01028601968-art.github.io/coffeebox/\",\"https://a01028601968-art.github.io/coffeebox/llms.txt\"]}"
+```
+
+응답이 **202**면 접수된 것입니다(색인 반영은 수일). 2026-12-12 최초 제출 완료.
+
+## 3-1. 색인 상태 (2026-12-12 직접 측정 — 다음에 같은 방법으로 다시 볼 것)
+
+| 항목 | 결과 |
+|---|---|
+| 사이트 응답 | `/` · `/llms.txt` · `/robots.txt` · `/sitemap.xml` 모두 **200** |
+| 구글 색인 `site:a01028601968-art.github.io` | **0건** |
+| 빙 색인 (정확한 URL 검색) | **0건** → IndexNow 제출(202) |
+| 네이버 블로그 글의 구글 색인 | **0건** (블로그 글 문장으로 검색해 확인) |
+
+→ 색인이 열리기 전까지는 llms.txt·JSON-LD를 아무리 다듬어도 3대 AI에 도달하지 않습니다. 배포 후 **IndexNow 제출 + 구글 Search Console 색인 요청**을 세트로 합니다.
+
+## 4. 내용을 고칠 때
+
+### 가격·메뉴를 바꾸면 세 곳을 같이 고친다
+1. `index.html` 의 가격표(`<div class="row">` 블록)
+2. `index.html` 안의 JSON-LD `hasMenu` (구조화 데이터)
+3. `llms.txt` 의 메뉴 표
+
+셋이 어긋나면 AI가 서로 다른 가격을 읽습니다. 고친 뒤:
+
+```bash
+python3 promo/website/tools/check.py
+```
+
+### 사진을 바꾸면
+`promo/assets/` 에 새 원본을 두고 `tools/build-assets.py` 의 `JOBS` 목록에 한 줄 추가한 뒤 실행합니다.
+원본은 지우지 않습니다(되돌리기용). 사진 파일 이름은 영문으로 나갑니다(웹 주소 안전).
+
+```bash
+python3 promo/website/tools/build-assets.py
+```
+
+### 화면 확인
+```bash
+python3 promo/website/tools/preview.py   # promo/website-work/preview/ 에 PC·모바일 스크린샷
+```
+(처음 한 번: `pip install playwright && python3 -m playwright install --only-shell chromium`)
+
+## 5. 쓰면 안 되는 것 (매장 규칙)
+
+- **개인 휴대폰 번호 금지.** 공개되는 곳에는 매장 전화 `051-894-1119` 만 씁니다.
+- **'공부 카페'·'시험기간' 맥락 금지.** 오래 앉아 있기 좋은 곳으로 소개하지 않습니다.
+- 확인되지 않은 정보 금지: 주차 높이·이용 시간 제한, 유아용 의자 있음, 예약 없이 대관, 배달 가능 시간 등.
+  새로 확인되면 그때 추가합니다.
+- AI 생성 이미지·다른 매장 사진 금지. 사진은 매장에서 직접 찍은 것만.
+
+`tools/check.py` 가 휴대폰 번호와 금지 문구를 자동으로 검사합니다.
+
+## 6. 아직 확인이 필요한 것
+
+- **불고기버거(3,900원·세트 6,900원)**: 2026-12-09~10 출시 예정으로 정리돼 있어 메뉴에 `NEW` 로 넣었습니다.
+  실제 판매 개시 전이라면 `NEW` 표기를 빼거나 메뉴에서 잠시 내려 주세요.
+- ~~양배추토스트 2개 6,900원~~: 2026-12-13 사장님 지시로 판매 종료 — 메뉴판·JSON-LD·llms.txt·FAQ 문구에서 모두 삭제했습니다. 다시 넣지 않습니다.
+- ICE 추가금은 2026-12-17 매장 메뉴판 기준입니다 — 400원(바닐라·고구마·녹차·초코라떼, 티 4종·녹차, 에스프레소),
+  500원(아메리카노·카페라떼·카페모카·카라멜마끼아또·카푸치노·디카페인), 300원(헤즐넛), 1,000원(생 레몬·자몽에이드·제주감귤차).
+  화면에는 +금액 대신 실제 아이스 금액을 적습니다. 매장 메뉴판이 바뀌면 위 3곳(가격표·JSON-LD hasMenu·llms.txt 표)을 함께 고칩니다.
+- 2026-12-18: 커피 메뉴명을 `핸드드립 …`으로 통일하고 `핸드드립 디카페인`·`녹차`를 추가했습니다(배민·쿠팡이츠와 같은 이름).
+  리뷰 수치는 2026-12-18 공개 화면(방문자 38건·별점 4.83, 전체 60건)으로 맞춰습니다. 리뷰가 늘면 index.html 6곳·llms.txt 5곳·guide/parking.html 1곳을 함께 고칩니다.
