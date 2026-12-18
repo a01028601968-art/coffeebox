@@ -16,6 +16,7 @@ promo/website/
 ├── robots.txt          검색엔진 + AI 크롤러 허용, sitemap 위치
 ├── sitemap.xml         검색엔진 제출용
 ├── llms.txt            AI가 읽는 요약 문서 (상호·주소·영업시간·메뉴·대관·FAQ·링크)
+├── guide/              손님 질문형 안내 페이지 (parking.html · group-rental.html · handdrip-decaf.html)
 ├── assets/             웹용 사진 사본 + favicon.svg
 └── tools/
     ├── build-assets.py 원본 사진 → 웹용 사본 만들기
@@ -134,4 +135,5 @@ python3 promo/website/tools/preview.py   # promo/website-work/preview/ 에 PC·�
   500원(아메리카노·카페라떼·카페모카·카라멜마끼아또·카푸치노·디카페인), 300원(헤즐넛), 1,000원(생 레몬·자몽에이드·제주감귤차).
   화면에는 +금액 대신 실제 아이스 금액을 적습니다. 매장 메뉴판이 바뀌면 위 3곳(가격표·JSON-LD hasMenu·llms.txt 표)을 함께 고칩니다.
 - 2026-12-18: 커피 메뉴명을 `핸드드립 …`으로 통일하고 `핸드드립 디카페인`·`녹차`를 추가했습니다(배민·쿠팡이츠와 같은 이름).
-  리뷰 수치는 2026-12-18 공개 화면(방문자 38건·별점 4.83, 전체 60건)으로 맞춰습니다. 리뷰가 늘면 index.html 6곳·llms.txt 5곳·guide/parking.html 1곳을 함께 고칩니다.
+  리뷰 수치는 2026-12-18 공개 화면(방문자 38건·별점 4.83, 전체 60건)으로 맞췄습니다. 리뷰가 늘면 index.html 6곳·llms.txt 5곳·guide/parking.html 1곳·guide/group-rental.html 1곳·guide/handdrip-decaf.html 1곳을 함께 고칩니다.
+- 2026-12-18: 손님 질문형 가이드 2편(`guide/group-rental.html` 부산 가야동·동의대 단체 모임·대관, `guide/handdrip-decaf.html` 핸드드립·디카페인 과테말라 안티구아)을 추가하고 index.html·llms.txt·sitemap.xml에 연결했습니다. 대관 조건은 홈페이지·llms.txt·네이버 예약과 같은 값(저녁 8:30 이후, 1시간 99,000·2시간 180,000·3시간 270,000원 부가세 포함, 1~30명, 동시 1건, 이용 2시간 전까지 전화 또는 네이버 예약·신청 후 사장님 확정)으로 유지합니다.
