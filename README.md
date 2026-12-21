@@ -16,7 +16,7 @@ promo/website/
 ├── robots.txt          검색엔진 + AI 크롤러 허용, sitemap 위치
 ├── sitemap.xml         검색엔진 제출용
 ├── llms.txt            AI가 읽는 요약 문서 (상호·주소·영업시간·메뉴·대관·FAQ·링크)
-├── guide/              손님 질문형 안내 페이지 (parking.html · group-rental.html · handdrip-decaf.html)
+├── guide/              손님 질문형 안내 페이지 (parking.html · group-rental.html · handdrip-decaf.html · dessert-waffle.html)
 ├── assets/             웹용 사진 사본 + favicon.svg
 └── tools/
     ├── build-assets.py 원본 사진 → 웹용 사본 만들기
@@ -138,3 +138,4 @@ python3 promo/website/tools/preview.py   # promo/website-work/preview/ 에 PC·�
 - 2026-12-19: 리뷰 수치 정정 — `방문자 리뷰 38건`을 2026-12-19 공개 화면 기준 **방문자 리뷰 57건(텍스트 39·키워드·별점 18)**, **전체 61건**(+블로그 4), 별점 4.83/5.0으로 index.html·llms.txt·guide 3편에서 함께 고쳤습니다. index.html FAQ Q16의 키워드 수(`아늑해요` 4·`대화하기 좋아요` 9·`인테리어가 멋져요` 9)도 본문·JSON-LD와 같은 **5·11·13**으로 통일했습니다.
 - 2026-12-20: 리뷰 수치 정정 — 2026-12-20 공개 화면 기준 **방문자 리뷰 64건(텍스트 45·키워드·별점 19)**, **전체 68건**(+블로그 4), 별점 4.86/5.0으로 index.html·llms.txt·guide 3편에서 함께 고쳤습니다. dateModified·sitemap lastmod·기준일도 2026-12-20으로 갱신했습니다.
 - 2026-12-18: 손님 질문형 가이드 2편(`guide/group-rental.html` 부산 가야동·동의대 단체 모임·대관, `guide/handdrip-decaf.html` 핸드드립·디카페인 과테말라 안티구아)을 추가하고 index.html·llms.txt·sitemap.xml에 연결했습니다. 대관 조건은 홈페이지·llms.txt·네이버 예약과 같은 값(저녁 8:30 이후, 1시간 99,000·2시간 180,000·3시간 270,000원 부가세 포함, 1~30명, 동시 1건, 이용 2시간 전까지 전화 또는 네이버 예약·신청 후 사장님 확정)으로 유지합니다.
+- 2026-12-21: 겨울 신메뉴 **생크림 벨지움 와플**(단품 5,000원 · 핸드드립 아메리카노 세트 8,000원, 매장 전용, 사장님 2026-12-20 확정·배민/쿠팡이츠 단품 등록)을 메뉴표·JSON-LD hasMenu·FAQ Q20·llms.txt에 추가하고 새손님 질문형 가이드 `guide/dessert-waffle.html`(가야동 카페 디저트·동의대역 생크림 벨지움 와플, 사진 `assets/menu-waffle.jpg`)을 신설해 index 푸터·llms.txt·sitemap에 연결했습니다. 같은 날 네이버 플레이스 공개 화면 기준 리뷰 수치는 방문자 64건(텍스트 45·키워드·별점 19)·전체 68건·별점 4.86 그대로이고, '이런 점이 좋았어요' 키워드 수만 커피 41·디저트 20·인테리어 17·친절 17·음료 14·대화 11·청결 9·주차 6·아늑 5·가성비 5로 갱신했으며 기준일을 2026-12-21로 고쳤습니다.
