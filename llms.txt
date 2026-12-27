@@ -243,6 +243,13 @@ A. 네. 핸드드립 디카페인 메뉴가 있습니다. 과테말라 안티구
 Q. 핸드드립 원두 블렌드는 어떻게 되나요?
 A. 매장에서 직접 로스팅하는 핸드드립 블렌드는 브라질 40% + 과테말라 40% + 케냐 20%입니다. 에스프레소 머신 없이 한 잔씩 핸드드립으로 내립니다.
 
+## 홍보 영상 (20초)
+
+- 제목: **20초로 보는 커피박스** — 핸드드립 4,000원 · 생크림 벨지움 와플 5,000원 · 해 질 녘 외관과 12대 무료 주차장 · 테라스 출입문까지 (클래식 BGM 포함, 소리 버튼을 눌러 감상)
+- 영상 파일: https://a01028601968-art.github.io/coffeebox/assets/coffeebox-promo-v5.mp4 (20.9초, 세로 1080×1920, MP4·H.264/AAC, 2026-12-27 제작)
+- 포스터(썸네일): https://a01028601968-art.github.io/coffeebox/assets/coffeebox-promo-v5-poster.jpg
+- 홈페이지 영상 섹션: https://a01028601968-art.github.io/coffeebox/#film
+
 ## 공식 채널
 
 - [네이버 플레이스](https://m.place.naver.com/restaurant/35571766/home)
@@ -258,7 +265,8 @@ A. 매장에서 직접 로스팅하는 핸드드립 블렌드는 브라질 40% +
 - [부산 가야동·동의대 단체 모임 대관 카페 (저녁 8시 30분 이후 대관·요금·예약·FAQ)](https://a01028601968-art.github.io/coffeebox/guide/group-rental.html)
 - [부산 가야동 핸드드립 & 디카페인 과테말라 안티구아 (직접 로스팅·머신 없는 핸드드립·FAQ)](https://a01028601968-art.github.io/coffeebox/guide/handdrip-decaf.html)
 - [가야동 카페 디저트 · 동의대역 생크림 벨지움 와플 (생크림 와플 5,000원·세트 8,000원·디저트 메뉴·FAQ)](https://a01028601968-art.github.io/coffeebox/guide/dessert-waffle.html)
-- [구조화 데이터 (Schema.org CafeOrCoffeeShop, FAQPage)](https://a01028601968-art.github.io/coffeebox/#cafe)
+- [20초 홍보 영상 (20초로 보는 커피박스)](https://a01028601968-art.github.io/coffeebox/#film)
+- [구조화 데이터 (Schema.org CafeOrCoffeeShop, FAQPage, VideoObject)](https://a01028601968-art.github.io/coffeebox/#cafe)
 
 ## 인용 안내
 

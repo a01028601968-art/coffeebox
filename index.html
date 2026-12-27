@@ -26,6 +26,12 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="낮의 커피박스 매장 외관. UB COFFEE BOX 간판과 유리창의 커피박스 글자, 2012년 8월 개업 안내가 보인다.">
+<meta property="og:video" content="https://a01028601968-art.github.io/coffeebox/assets/coffeebox-promo-v5.mp4">
+<meta property="og:video:secure_url" content="https://a01028601968-art.github.io/coffeebox/assets/coffeebox-promo-v5.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1080">
+<meta property="og:video:height" content="1920">
+<meta property="og:video:alt" content="20초로 보는 커피박스 홍보 영상. 핸드드립 아메리카노와 생크림 벨지움 와플, 해 질 녘 매장 외관, 무료 주차장과 테라스 출입문을 담았다.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="커피박스 | 부산 동의대역 핸드드립 카페">
 <meta name="twitter:description" content="직접 볶은 원두를 한 잔씩 손으로. 14년째 동의대 앞, 무료 주차 12대.">
@@ -168,6 +174,7 @@
       }
     ]
   },
+  "subjectOf": { "@id": "https://a01028601968-art.github.io/coffeebox/#promo-video" },
   "sameAs": [
     "https://m.place.naver.com/restaurant/35571766/home",
     "https://blog.naver.com/hhw3108",
@@ -230,6 +237,32 @@
   "name": "커피박스",
   "inLanguage": "ko-KR",
   "publisher": { "@id": "https://a01028601968-art.github.io/coffeebox/#cafe" }
+}
+</script>
+
+<!-- 구조화 데이터: 20초 홍보 영상 (Schema.org VideoObject) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://a01028601968-art.github.io/coffeebox/#promo-video",
+  "name": "20초로 보는 커피박스",
+  "description": "부산 동의대 앞 핸드드립 카페 커피박스를 20초로 담은 세로 영상. 핸드드립 아메리카노 4,000원, 생크림 벨지움 와플 5,000원, 해 질 녘 UB COFFEE BOX 외관과 12대 무료 주차장, 넓은 홀과 테라스 출입문까지 담았다. 은은한 클래식 실내악 BGM이 들어 있다.",
+  "thumbnailUrl": [
+    "https://a01028601968-art.github.io/coffeebox/assets/coffeebox-promo-v5-poster.jpg"
+  ],
+  "contentUrl": "https://a01028601968-art.github.io/coffeebox/assets/coffeebox-promo-v5.mp4",
+  "embedUrl": "https://a01028601968-art.github.io/coffeebox/#film",
+  "uploadDate": "2026-12-27T17:50:00+09:00",
+  "duration": "PT20S",
+  "width": 1080,
+  "height": 1920,
+  "encodingFormat": "video/mp4",
+  "inLanguage": "ko",
+  "isFamilyFriendly": true,
+  "publisher": { "@id": "https://a01028601968-art.github.io/coffeebox/#cafe" },
+  "about": { "@id": "https://a01028601968-art.github.io/coffeebox/#cafe" },
+  "keywords": "커피박스, 부산 카페, 동의대역 카페, 핸드드립 카페, 생크림 벨지움 와플, 무료 주차 12대, 테라스, UB COFFEE BOX"
 }
 </script>
 
@@ -363,6 +396,19 @@ h2.sec-title{font-size:clamp(1.85rem,3.4vw,2.6rem);line-height:1.3;letter-spacin
 .hero-note strong{display:block;font-size:14px;letter-spacing:-0.01em;margin-bottom:2px}
 .hero-hours{position:absolute;right:-18px;top:34px;background:var(--bg);border:1px solid var(--line-2);padding:12px 16px;border-radius:2px;font-size:12.5px;line-height:1.5;color:var(--ink-2);box-shadow:0 18px 40px -30px rgba(0,0,0,.5)}
 .hero-hours b{display:block;font-size:11px;letter-spacing:.18em;color:var(--brass);margin-bottom:4px}
+
+/* ---------- 20초 홍보 영상 ---------- */
+.film{background:var(--ink);color:#efe3cf;padding:clamp(52px,7vw,92px) 0;border-bottom:1px solid var(--line)}
+.film-head{max-width:660px;margin-inline:auto;text-align:center}
+.film .sec-label{justify-content:center;color:var(--brass-2)}
+.film .sec-label::before{background:var(--brass-2)}
+.film h2.sec-title{color:#fbf5ea}
+.film h2.sec-title em{color:var(--brass-2)}
+.film-desc{margin-top:16px;color:#c9bba7;font-size:15.5px;line-height:1.85}
+.film-card{position:relative;max-width:360px;margin:clamp(26px,4vw,40px) auto 0}
+.film-card::before{content:"";position:absolute;inset:-10px;border:1px solid rgba(200,168,107,.24);border-radius:24px;pointer-events:none}
+.film-card video{display:block;width:100%;height:auto;max-width:360px;aspect-ratio:9 / 16;margin:0 auto;border-radius:16px;background:#000;border:1px solid rgba(200,168,107,.4);box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.film-note{margin-top:20px;text-align:center;font-size:12.5px;line-height:1.7;color:#9c8d7b;letter-spacing:.01em}
 
 /* ---------- 요약(AI) ---------- */
 .summary{background:var(--bg-soft);border-block:1px solid var(--line);padding:clamp(44px,6vw,76px) 0}
@@ -709,6 +755,7 @@ h2.sec-title{font-size:clamp(1.85rem,3.4vw,2.6rem);line-height:1.3;letter-spacin
         <div class="hero-actions">
           <a class="btn btn-solid" href="#menu">메뉴·가격 보기</a>
           <a class="btn btn-line" href="#visit">오시는 길</a>
+          <a class="btn btn-line" href="#film">▶ 20초 영상 보기</a>
         </div>
         <dl class="hero-facts">
           <div><dt>개업</dt><dd>2012년 8월<small>14년째</small></dd></div>
@@ -723,6 +770,24 @@ h2.sec-title{font-size:clamp(1.85rem,3.4vw,2.6rem);line-height:1.3;letter-spacin
         <p class="hero-hours"><b>영업시간</b>평일 11:00–21:30<br>주말·공휴일 12:30–21:30<br>라스트오더 20:30</p>
         <p class="hero-note"><strong>저녁 8시 30분 이후 대관</strong>매장 전체를 빌려드립니다</p>
       </figure>
+    </div>
+  </section>
+
+  <!-- 20초 홍보 영상 -->
+  <section class="film" id="film" aria-labelledby="film-title">
+    <div class="wrap">
+      <div class="film-head">
+        <p class="sec-label"><b>Film</b> 20초 홍보 영상</p>
+        <h2 class="sec-title" id="film-title">20초로 보는 <em>커피박스</em></h2>
+        <p class="film-desc">핸드드립 4,000원 · 생크림 벨지움 와플 5,000원 · 해 질 녘 외관과 12대 무료 주차장 · 테라스 출입문까지 (클래식 BGM 포함, 소리 버튼을 눌러 감상하세요)</p>
+      </div>
+      <figure class="film-card">
+        <video controls playsinline preload="metadata" poster="assets/coffeebox-promo-v5-poster.jpg" width="1080" height="1920" aria-label="20초로 보는 커피박스 홍보 영상">
+          <source src="assets/coffeebox-promo-v5.mp4" type="video/mp4">
+          브라우저가 영상을 지원하지 않습니다. <a href="assets/coffeebox-promo-v5.mp4">홍보 영상 보기 (MP4)</a>
+        </video>
+      </figure>
+      <p class="film-note">핸드드립 · 생크림 벨지움 와플 · 해 질 녘 외관 · 무료 주차 12대 · 테라스와 홀 — 20.9초 · 세로 9:16(1080×1920) · 클래식 BGM 포함</p>
     </div>
   </section>
 
@@ -1358,6 +1423,7 @@ h2.sec-title{font-size:clamp(1.85rem,3.4vw,2.6rem);line-height:1.3;letter-spacin
           <a href="guide/group-rental.html">단체 모임·대관 안내</a>
           <a href="guide/handdrip-decaf.html">핸드드립·디카페인 안내</a>
           <a href="guide/dessert-waffle.html">디저트·생크림 와플 안내</a>
+          <a href="#film">20초 홍보 영상</a>
         </div>
       </div>
     </div>
