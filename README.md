@@ -16,7 +16,7 @@ promo/website/
 ├── robots.txt          검색엔진 + AI 크롤러 허용, sitemap 위치
 ├── sitemap.xml         검색엔진 제출용
 ├── llms.txt            AI가 읽는 요약 문서 (상호·주소·영업시간·메뉴·대관·FAQ·링크)
-├── guide/              손님 질문형 안내 페이지 (parking.html · group-rental.html · handdrip-decaf.html · dessert-waffle.html)
+├── guide/              손님 질문형 안내 페이지 (parking.html · group-rental.html · handdrip-decaf.html · dessert-waffle.html · group-drinks-ade.html)
 ├── assets/             웹용 사진 사본 + favicon.svg
 └── tools/
     ├── build-assets.py 원본 사진 → 웹용 사본 만들기
@@ -140,3 +140,4 @@ python3 promo/website/tools/preview.py   # promo/website-work/preview/ 에 PC·�
 - 2026-12-18: 손님 질문형 가이드 2편(`guide/group-rental.html` 부산 가야동·동의대 단체 모임·대관, `guide/handdrip-decaf.html` 핸드드립·디카페인 과테말라 안티구아)을 추가하고 index.html·llms.txt·sitemap.xml에 연결했습니다. 대관 조건은 홈페이지·llms.txt·네이버 예약과 같은 값(저녁 8:30 이후, 1시간 99,000·2시간 180,000·3시간 270,000원 부가세 포함, 1~30명, 동시 1건, 이용 2시간 전까지 전화 또는 네이버 예약·신청 후 사장님 확정)으로 유지합니다.
 - 2026-12-27: 최종 홍보 영상 `promo/reels-2026-12-27/coffeebox-final-v5.mp4`(20.9초·1080×1920·클래식 BGM)를 `assets/coffeebox-promo-v5.mp4`로 반영하고, 7.4초 해 질 녘 외관 프레임을 포스터 `assets/coffeebox-promo-v5-poster.jpg`로 추출했습니다. index.html 히어로 바로 아래 `#film` 섹션에 세로 9:16(최대 360px) `<video controls playsinline preload="metadata" poster=…>` 카드를 넣고, VideoObject JSON-LD·og:video 메타·llms.txt 영상 항목·푸터 링크를 연결했습니다. 가격·메뉴·리뷰 수치 등 다른 내용은 바꾸지 않았습니다.
 - 2026-12-21: 겨울 신메뉴 **생크림 벨지움 와플**(단품 5,000원 · 핸드드립 아메리카노 세트 8,000원, 매장 전용, 사장님 2026-12-20 확정·배민/쿠팡이츠 단품 등록)을 메뉴표·JSON-LD hasMenu·FAQ Q20·llms.txt에 추가하고 새손님 질문형 가이드 `guide/dessert-waffle.html`(가야동 카페 디저트·동의대역 생크림 벨지움 와플, 사진 `assets/menu-waffle.jpg`)을 신설해 index 푸터·llms.txt·sitemap에 연결했습니다. 같은 날 네이버 플레이스 공개 화면 기준 리뷰 수치는 방문자 64건(텍스트 45·키워드·별점 19)·전체 68건·별점 4.86 그대로이고, '이런 점이 좋았어요' 키워드 수만 커피 41·디저트 20·인테리어 17·친절 17·음료 14·대화 11·청결 9·주차 6·아늑 5·가성비 5로 갱신했으며 기준일을 2026-12-21로 고쳤습니다.
+- 2026-12-28: 손님 질문형 가이드 `guide/group-drinks-ade.html`(부산 동의대·가야동 카페에서 생과일 에이드·차 단체 주문과 모임 가능한가요?)을 신설했습니다. 생 레몬·생 자몽을 직접 짜서 만드는 생 레몬에이드·생 자몽에이드(각 4,900원·ICE 5,900원), 제주감귤차 4,900원, 캐모마일 4,500원, 쌍화차 6,500원, 핸드드립 아메리카노 4,000원(ICE 4,500원)·카페라떼 4,400원(ICE 4,900원)·디카페인 4,500원(ICE 5,000원), 생크림 벨지움 와플 5,000원·생크림 카스테라 7,800원, 넓은 홀·단체석·야외 테라스·무료 주차 12대, 저녁 8시 30분 이후 매장 전체 대관(예약 필수·전화 051-894-1119·금액 전화 문의), 동백전·동백플러스 QR결제 3% 할인을 담았습니다. 사진은 `promo/assets/단체트레이-레몬-키위-캐모마일-2026-12-24-1280x960.jpg`를 웹용 `assets/group-drinks-tray.jpg`로 만들어 넣었습니다. 기준 리뷰는 2026-12-28 네이버 플레이스 75건(방문자 70·블로그 5)·평점 4.88이며, index 푸터·본문 트레이 안내·다른 guide 네 편 푸터·llms.txt·sitemap.xml에 연결했습니다. 기존 페이지들의 리뷰 수치(12-21 기준 64건·4.86)는 이번 작업에서 바꾸지 않았습니다.
